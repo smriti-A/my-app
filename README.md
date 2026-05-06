@@ -43,6 +43,19 @@ npm install
 npm start
 App will open at http://localhost:3000
 
+🚀 DeploymentThis project is deployed on Netlify. Every push to the main branch triggers automatic deployment.
+🎯 Roadmap
+ Integrate backend with Node.js + Express Add MongoDB for user data storage
+ Implement JWT authentication
+ Add task categories and due dates
+ Dark/Light theme toggle
+
+ 👤 AuthorSmriti AGitHub: https://github.com/smriti-A
+ Live Demo: https://taskflow-smriti.netlify.app/
+
+If you found this project helpful, please give it a ⭐️!
+
+
 
 
 
